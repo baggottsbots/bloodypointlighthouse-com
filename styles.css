@@ -157,6 +157,7 @@ p{margin:0 0 1em}p:last-child{margin-bottom:0}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}.btn:hover,.sis a:hover{transform:none}}
 
 
+@media(max-width:900px){.nav-inner{padding-block:14px}}
 .hero-banner{text-align:center}.hero-banner .txt{margin-inline:auto}.hero-banner .lede{margin-inline:auto}.hero-banner .btn-row{justify-content:center}
 .hero-banner figure{border:1px solid var(--line);padding:10px;background:var(--surface);box-shadow:var(--shadow-lg)}
 .hero-banner .hero-logo{margin-inline:auto;--logo-w:230px}
